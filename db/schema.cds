@@ -12,8 +12,8 @@ entity CustomerMessage : cuid {
   messageUrgency: String(20);
   messageSentiment: String(20);
   titleCustomerLanguage: String(100);
-  customerId: Integer;
-  productId: Integer;
+  customerId: String(100);
+  productId: String(100);
   summaryCustomerLanguage: String(500);
   originatingCountry: String(50);
   sourceLanguage: String(20);
@@ -22,4 +22,3 @@ entity CustomerMessage : cuid {
   suggestedResponseEnglish: String(500);
   suggestedResponseCustomerLanguage: String(500);
 }
-
